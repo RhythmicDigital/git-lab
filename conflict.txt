@@ -1,1 +1,1 @@
-This line will conflict from master
+Resolved line: kept both ideas from master and conflict-branch
