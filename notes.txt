@@ -1,1 +1,2 @@
 Line 1: original content
+Line 2: added on feature branch
